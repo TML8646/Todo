@@ -24,9 +24,9 @@
 
 ## 当前版本
 
-- 最新发布：`v1.2.1`
-- `Todo-Portable.zip`：SHA-256 `6b9822beaef6e20d1e596cf4ba51df96af1e3d58207498d9f04d888953e78345`
-- `Todo-app.asar`：1,420,904 字节，SHA-256 `782e8eac4993375ad95573c739074c03dfa365a6faa586c6dabae7466dbb48f5`
+- 最新发布：`v1.2.2`
+- `Todo-Portable.zip`：SHA-256 `d7f71baab77b1c7ab3cfc0b3d60563fabf7c80472192f7b9ab218f31105bb93c`
+- `Todo-app.asar`：1,448,884 字节，SHA-256 `e1b2107c30cf3ef2e7796f72808e84055c687e207e49a38c6c8c2efe962c6656`
 - `latest.json`：客户端检查更新读取的版本清单（`version` + `asar.sha256/size`）
 
 ## 在线更新说明
